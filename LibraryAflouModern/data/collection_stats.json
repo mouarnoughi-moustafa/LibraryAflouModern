@@ -1,0 +1,359 @@
+[
+  {
+    "id": 1,
+    "category": "علم الأحياء",
+    "ddc": "570",
+    "titles": 13,
+    "copies": 15
+  },
+  {
+    "id": 2,
+    "category": "الهندسة المعمارية",
+    "ddc": "720",
+    "titles": 19,
+    "copies": 24
+  },
+  {
+    "id": 3,
+    "category": "الهندسة الكهربائية",
+    "ddc": "537",
+    "titles": 11,
+    "copies": 14
+  },
+  {
+    "id": 4,
+    "category": "إدارة الأعمال",
+    "ddc": "650",
+    "titles": 95,
+    "copies": 160
+  },
+  {
+    "id": 5,
+    "category": "إعلام آلي",
+    "ddc": "004",
+    "titles": 184,
+    "copies": 333
+  },
+  {
+    "id": 6,
+    "category": "إعلام و إتصال",
+    "ddc": "070",
+    "titles": 32,
+    "copies": 61
+  },
+  {
+    "id": 7,
+    "category": "أدب عربي",
+    "ddc": "810",
+    "titles": 87,
+    "copies": 161
+  },
+  {
+    "id": 8,
+    "category": "أدب فرنسي",
+    "ddc": "840",
+    "titles": 140,
+    "copies": 256
+  },
+  {
+    "id": 9,
+    "category": "الأغذية",
+    "ddc": "640",
+    "titles": 60,
+    "copies": 97
+  },
+  {
+    "id": 10,
+    "category": "الإقتصاد",
+    "ddc": "330",
+    "titles": 151,
+    "copies": 325
+  },
+  {
+    "id": 11,
+    "category": "البحث العلمي",
+    "ddc": "000",
+    "titles": 20,
+    "copies": 35
+  },
+  {
+    "id": 12,
+    "category": "البيئة",
+    "ddc": "550",
+    "titles": 27,
+    "copies": 42
+  },
+  {
+    "id": 13,
+    "category": "التراجم و السير",
+    "ddc": "920",
+    "titles": 100,
+    "copies": 126
+  },
+  {
+    "id": 14,
+    "category": "التربية و التعليم",
+    "ddc": "370",
+    "titles": 317,
+    "copies": 531
+  },
+  {
+    "id": 15,
+    "category": "الجغرافيا",
+    "ddc": "910",
+    "titles": 40,
+    "copies": 81
+  },
+  {
+    "id": 16,
+    "category": "الروايات",
+    "ddc": "813",
+    "titles": 416,
+    "copies": 483
+  },
+  {
+    "id": 17,
+    "category": "الرياضة",
+    "ddc": "790",
+    "titles": 46,
+    "copies": 170
+  },
+  {
+    "id": 18,
+    "category": "الرياضيات",
+    "ddc": "510",
+    "titles": 62,
+    "copies": 102
+  },
+  {
+    "id": 19,
+    "category": "الشعر",
+    "ddc": "811",
+    "titles": 188,
+    "copies": 422
+  },
+  {
+    "id": 20,
+    "category": "الطب",
+    "ddc": "610",
+    "titles": 146,
+    "copies": 256
+  },
+  {
+    "id": 21,
+    "category": "العلوم السياسية",
+    "ddc": "320",
+    "titles": 214,
+    "copies": 377
+  },
+  {
+    "id": 22,
+    "category": "الفنون و المسرح",
+    "ddc": "700",
+    "titles": 96,
+    "copies": 151
+  },
+  {
+    "id": 23,
+    "category": "الفيزياء",
+    "ddc": "530",
+    "titles": 61,
+    "copies": 76
+  },
+  {
+    "id": 24,
+    "category": "القانون",
+    "ddc": "340",
+    "titles": 544,
+    "copies": 1200
+  },
+  {
+    "id": 25,
+    "category": "القواميس",
+    "ddc": "030",
+    "titles": 117,
+    "copies": 182
+  },
+  {
+    "id": 26,
+    "category": "الكيمياء",
+    "ddc": "540",
+    "titles": 36,
+    "copies": 102
+  },
+  {
+    "id": 27,
+    "category": "اللغة العربية",
+    "ddc": "410",
+    "titles": 168,
+    "copies": 321
+  },
+  {
+    "id": 28,
+    "category": "المعاجم",
+    "ddc": "031",
+    "titles": 61,
+    "copies": 139
+  },
+  {
+    "id": 29,
+    "category": "الموسوعات",
+    "ddc": "032",
+    "titles": 719,
+    "copies": 1133
+  },
+  {
+    "id": 30,
+    "category": "سلاسل",
+    "ddc": "033",
+    "titles": 178,
+    "copies": 438
+  },
+  {
+    "id": 31,
+    "category": "الموسيقى",
+    "ddc": "780",
+    "titles": 14,
+    "copies": 22
+  },
+  {
+    "id": 32,
+    "category": "هندسة ميكانيكية",
+    "ddc": "516",
+    "titles": 15,
+    "copies": 30
+  },
+  {
+    "id": 33,
+    "category": "تاريخ آسيا",
+    "ddc": "950",
+    "titles": 65,
+    "copies": 142
+  },
+  {
+    "id": 34,
+    "category": "تاريخ إفريقيا",
+    "ddc": "960",
+    "titles": 387,
+    "copies": 790
+  },
+  {
+    "id": 35,
+    "category": "تاريخ إفريقيا بالفرنسية",
+    "ddc": "961",
+    "titles": 341,
+    "copies": 679
+  },
+  {
+    "id": 36,
+    "category": "تاريخ أوروبا",
+    "ddc": "940",
+    "titles": 9,
+    "copies": 23
+  },
+  {
+    "id": 37,
+    "category": "ذوي االإحتياجات الخاصة",
+    "ddc": "308",
+    "titles": 14,
+    "copies": 22
+  },
+  {
+    "id": 38,
+    "category": "علم الأثار",
+    "ddc": "023",
+    "titles": 3,
+    "copies": 25
+  },
+  {
+    "id": 39,
+    "category": "علم الإجتماع",
+    "ddc": "300",
+    "titles": 138,
+    "copies": 281
+  },
+  {
+    "id": 40,
+    "category": "علم المكتبات",
+    "ddc": "020",
+    "titles": 31,
+    "copies": 51
+  },
+  {
+    "id": 41,
+    "category": "علم النباتات",
+    "ddc": "580",
+    "titles": 6,
+    "copies": 9
+  },
+  {
+    "id": 42,
+    "category": "علم النفس",
+    "ddc": "150",
+    "titles": 255,
+    "copies": 476
+  },
+  {
+    "id": 43,
+    "category": "علوم الأرض و الفلك",
+    "ddc": "520",
+    "titles": 19,
+    "copies": 26
+  },
+  {
+    "id": 44,
+    "category": "علم الحيوانات",
+    "ddc": "590",
+    "titles": 15,
+    "copies": 22
+  },
+  {
+    "id": 45,
+    "category": "الفلسفة",
+    "ddc": "110",
+    "titles": 97,
+    "copies": 172
+  },
+  {
+    "id": 46,
+    "category": "الكتب الدينية",
+    "ddc": "210",
+    "titles": 393,
+    "copies": 866
+  },
+  {
+    "id": 47,
+    "category": "اللغات",
+    "ddc": "400",
+    "titles": 56,
+    "copies": 86
+  },
+  {
+    "id": 48,
+    "category": "المحاسبة",
+    "ddc": "331",
+    "titles": 80,
+    "copies": 156
+  },
+  {
+    "id": 49,
+    "category": "كتب الأطفال",
+    "ddc": "808",
+    "titles": 592,
+    "copies": 950
+  },
+  {
+    "id": 50,
+    "category": "الإدارة العامة",
+    "ddc": "350",
+    "titles": 221,
+    "copies": 346
+  },
+  {
+    "id": 51,
+    "category": "المجلات",
+    "ddc": "019",
+    "titles": 29,
+    "copies": 133
+  }
+]

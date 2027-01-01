@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بدون اتصال - مكتبة آفلو</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #F8FAFC 0%, #E2E8F0 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: #1E293B;
+        }
+        .offline-card {
+            background: white;
+            border-radius: 24px;
+            padding: 48px;
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1);
+            border: 1px solid #E2E8F0;
+        }
+        .icon {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 24px;
+            background: linear-gradient(135deg, #1E293B, #0D9488);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .icon svg { width: 50px; height: 50px; color: white; }
+        h1 { font-size: 1.75rem; font-weight: 700; margin-bottom: 12px; color: #1E293B; }
+        p { color: #64748B; line-height: 1.7; margin-bottom: 24px; }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 28px;
+            background: #0D9488;
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 600;
+            font-family: inherit;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .btn:hover { background: #0F766E; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(13, 148, 136, 0.3); }
+        .features {
+            margin-top: 32px;
+            padding-top: 24px;
+            border-top: 1px solid #E2E8F0;
+            text-align: right;
+        }
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 0;
+            color: #475569;
+            font-size: 0.95rem;
+        }
+        .feature svg { width: 20px; height: 20px; color: #0D9488; flex-shrink: 0; }
+        @media (prefers-color-scheme: dark) {
+            body { background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); }
+            .offline-card { background: #1E293B; border-color: #334155; }
+            h1 { color: #F8FAFC; }
+            p { color: #94A3B8; }
+            .feature { color: #CBD5E1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="offline-card">
+        <div class="icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            </svg>
+        </div>
+        
+        <h1>أنت غير متصل بالإنترنت</h1>
+        <p>لا يمكن تحميل الصفحة المطلوبة حالياً. بعض الميزات قد لا تعمل بدون اتصال، لكن يمكنك تصفح الصفحات التي زرتها سابقاً.</p>
+        
+        <button class="btn" onclick="window.location.reload()">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18">
+                <path d="M23 4v6h-6"></path>
+                <path d="M1 20v-6h6"></path>
+                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+            </svg>
+            إعادة المحاولة
+        </button>
+        
+        <div class="features">
+            <div class="feature">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                الصفحات المزارة سابقاً متاحة
+            </div>
+            <div class="feature">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"></path><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"></path><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"></path></svg>
+                بطاقة القارئ المحفوظة محلياً
+            </div>
+            <div class="feature">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+                المزامنة التلقائية عند العودة للاتصال
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Auto-retry when online
+        window.addEventListener('online', () => {
+            window.location.reload();
+        });
+        
+        // Show online status
+        if (navigator.onLine) {
+            document.querySelector('h1').textContent = 'الاتصال متاح';
+            document.querySelector('p').textContent = 'يبدو أنك متصل الآن. جرب إعادة تحميل الصفحة.';
+        }
+    </script>
+</body>
+</html>

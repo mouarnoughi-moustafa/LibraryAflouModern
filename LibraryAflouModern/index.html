@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مكتبة المطالعة العمومية – ملحقة الشهيد شريط محمد – آفلو، التابعة لوزارة الثقافة والفنون">
+    <meta name="theme-color" content="#1E293B">
+    <meta name="keywords" content="مكتبة، مطالعة، آفلو، الأغواط، وزارة الثقافة، كتب، فهرس، بطاقة قارئ، أنشطة ثقافية">
+    <meta name="author" content="مكتبة المطالعة العمومية – ملحقة الشهيد شريط محمد">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="مكتبة المطالعة العمومية – ملحقة الشهيد شريط محمد – آفلو">
+    <meta property="og:description" content="فضاء معرفي مفتوح يهدف إلى إتاحة الكتب والمراجع للجميع، ودعم البحث العلمي والطلاب، وتنظيم الأنشطة الثقافية والتربوية.">
+    <meta property="og:image" content="https://library-aflou.dz/og-image.jpg">
+    <meta property="og:url" content="https://library-aflou.dz">
+    <meta property="og:locale" content="ar_DZ">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="مكتبة المطالعة العمومية – ملحقة الشهيد شريط محمد – آفلو">
+    <meta name="twitter:description" content="فضاء معرفي مفتوح للكتب والبحث والأنشطة الثقافية في آفلو، الأغواط.">
+    <title>مكتبة المطالعة العمومية – ملحقة الشهيد شريط محمد – آفلو</title>
+
+    <!-- JSON-LD Structured Data: Library -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Library",
+        "name": "مكتبة المطالعة العمومية – ملحقة الشهيد شريط محمد",
+        "alternateName": "مكتبة آفلو العمومية",
+        "description": "مكتبة مطالعة عمومية تابعة لوزارة الثقافة والفنون، تقع في آفلو، ولاية الأغواط، الجزائر. توفر خدمات الإعارة، البحث، والأنشطة الثقافية.",
+        "url": "https://library-aflou.dz",
+        "telephone": "+213-29-12-34-567",
+        "email": "biblioteca.aflou@culture.gov.dz",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "حي الشهيد شريط محمد",
+            "addressLocality": "آفلو",
+            "addressRegion": "الأغواط",
+            "addressCountry": "DZ"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "33.9667",
+            "longitude": "1.7500"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+                "opens": "08:00",
+                "closes": "18:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "09:00",
+                "closes": "14:00"
+            }
+        ],
+        "parentOrganization": {
+            "@type": "GovernmentOrganization",
+            "name": "وزارة الثقافة والفنون",
+            "url": "https://www.culture.gov.dz"
+        },
+        "sameAs": [
+            "https://www.facebook.com/profile.php?id=100083372169394",
+            "https://twitter.com/culture_dz",
+            "https://youtube.com/@culturealgerie",
+            "https://instagram.com/culture.dz"
+        ]
+    }
+    </script>
+
+    <!-- Google Fonts: IBM Plex Sans Arabic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Feather Icons (pinned version) -->
+    <script src="https://unpkg.com/feather-icons@4.29.2/dist/feather.min.js"></script>
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1E293B">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+    <!-- Floating Glass Navbar -->
+    <nav class="navbar" role="navigation" aria-label="التنقل الرئيسي">
+        <div class="navbar-brand">
+            <div class="navbar-logo" aria-hidden="true">
+                <img src="images/logo.jpg" alt="شعار المكتبة" style="width: 100%; height: 100%; object-fit: contain;">
+            </div>
+            <div class="navbar-title-group">
+                <span class="navbar-title">مكتبة المطالعة العمومية</span>
+                <span class="navbar-subtitle">ملحقة الشهيد شريط محمد – آفلو</span>
+            </div>
+        </div>
+
+        <div class="navbar-nav" id="navbarNav" role="menubar">
+            <a href="#hero" class="nav-link active" role="menuitem">الرئيسية</a>
+            <a href="#services" class="nav-link" role="menuitem">الخدمات</a>
+            <a href="#catalog" class="nav-link" role="menuitem">الفهرس</a>
+            <a href="#agenda" class="nav-link" role="menuitem">الأجندة</a>
+            <a href="#membership" class="nav-link" role="menuitem">بطاقة القارئ</a>
+            <a href="#contact" class="nav-link" role="menuitem">التواصل</a>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الليلي" title="تبديل الوضع">
+            <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="navbarNav">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <span class="hero-badge" aria-label="مؤسسة ثقافية رسمية">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    مؤسسة ثقافية عمومية تابعة لوزارة الثقافة والفنون
+                </span>
+
+                <h1 id="hero-title" class="hero-title">
+                    مكتبة المطالعة العمومية<br>
+                    <span>ملحقة الشهيد شريط محمد – آفلو</span>
+                </h1>
+
+                <p class="hero-description">
+                    فضاء معرفي مفتوح يهدف إلى إتاحة الكتب والمراجع للجميع، ودعم البحث العلمي والطلاب، وتنظيم الأنشطة الثقافية والتربوية التي تثري المجتمع المحلي وتحيي التراث الثقافي في آفلو والأغواط.
+                </p>
+
+                <div class="hero-search" role="search" aria-label="البحث في الفهرس">
+                    <div class="search-input-wrapper">
+                        <input type="search" class="search-input" placeholder="ابحث عن كتاب، مؤلف، أو موضوع..." aria-label="كلمة البحث" id="heroSearchInput">
+                        <button class="search-btn" aria-label="بحث" id="heroSearchBtn">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="hero-stats" aria-label="إحصائيات المكتبة">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="7128">0</span>
+                        <span class="stat-label">عنوان متاح</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="13120">0</span>
+                        <span class="stat-label">نسخة متوفرة</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="51">0</span>
+                        <span class="stat-label">تخصص مصنف</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="3200">0</span>
+                        <span class="stat-label">قارئ مسجل</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-cards" aria-label="أخر الإضافات والفعاليات">
+                <!-- Latest Books Card -->
+                <article class="hero-card large" aria-labelledby="latestBooksTitle">
+                    <div class="card-header">
+                        <div class="card-icon books" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                        </div>
+                        <span class="card-tag new">جديد</span>
+                    </div>
+                    <h3 id="latestBooksTitle" class="card-title">آخر الكتب المضافة للفهرس</h3>
+                    <div class="book-list" id="latestBooksList" role="list" aria-label="قائمة أحدث الكتب">
+                        <!-- Populated by JS -->
+                    </div>
+                    <button class="card-action" onclick="document.getElementById('catalog').scrollIntoView({behavior: 'smooth'})">
+                        استعرض الفهرس الكامل
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </button>
+                </article>
+
+                <!-- Upcoming Event Card -->
+                <article class="hero-card" aria-labelledby="nextEventTitle">
+                    <div class="card-header">
+                        <div class="card-icon events" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                        </div>
+                        <span class="card-tag soon">قريباً</span>
+                    </div>
+                    <h3 id="nextEventTitle" class="card-title">أقرب فعالية ثقافية</h3>
+                    <div class="event-details" id="nextEventDetails" aria-label="تفاصيل الفعالية القادمة">
+                        <!-- Populated by JS -->
+                    </div>
+                    <button class="card-action" onclick="document.getElementById('agenda').scrollIntoView({behavior: 'smooth'})">
+                        عرض الأجندة الكاملة
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </button>
+                </article>
+
+                <!-- Digital Catalog Highlight -->
+                <article class="hero-card" aria-labelledby="digitalCatalogTitle">
+                    <div class="card-header">
+                        <div class="card-icon digital" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><path d="M8 21h8"></path><path d="M12 17v4"></path></svg>
+                        </div>
+                        <span class="card-tag featured">مميز</span>
+                    </div>
+                    <h3 id="digitalCatalogTitle" class="card-title">الفهرس الرقمي الذكي</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 16px;">بحث وتصفية فورية للكتب حسب التخصص مع عرض حالة التوفر مباشرة</p>
+                    <button class="card-action" onclick="document.getElementById('catalog').scrollIntoView({behavior: 'smooth'})">
+                        جرّب الفهرس الآن
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </button>
+                </article>
+            </div>
+        </section>
+
+        <!-- Library Facade -->
+        <section class="section" id="facade" aria-labelledby="facade-title">
+            <header class="section-header">
+                <h2 id="facade-title" class="section-title">واجهة <span>المكتبة</span></h2>
+            </header>
+            <div class="img-placeholder" style="max-width: 800px; margin: 0 auto;">
+                <img src="images/facade.png" alt="واجهة مكتبة المطالعة العمومية الشهيد شريط محمد - أفلو">
+            </div>
+        </section>
+
+        <section class="section" id="stats" aria-labelledby="stats-title">
+            <header class="section-header">
+                <span class="section-badge">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                    الرصيد الوثائقي
+                </span>
+                <h2 id="stats-title" class="section-title">إحصائيات <span>الرصيد الوثائقي</span></h2>
+                <p class="section-description">إجمالي الرصيد الوثائقي بمكتبة المطالعة العمومية ملحقة الشهيد شريط محمد – آفلو، مصنفاً حسب التصنيف العشري ديوي (DDC)</p>
+            </header>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; max-width: 1000px; margin: 0 auto 24px auto;">
+                <div style="background: var(--bg-card, #ffffff); border: 1px solid var(--border-color, #e2e8f0); border-radius: var(--radius-lg, 12px); padding: 20px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+                    <div style="font-size: 0.95rem; color: var(--text-secondary, #64748b); margin-bottom: 8px;">إجمالي التخصصات</div>
+                    <div style="font-size: 2rem; font-weight: 700; color: var(--color-primary, #0d9488);">51</div>
+                </div>
+                <div style="background: var(--bg-card, #ffffff); border: 1px solid var(--border-color, #e2e8f0); border-radius: var(--radius-lg, 12px); padding: 20px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+                    <div style="font-size: 0.95rem; color: var(--text-secondary, #64748b); margin-bottom: 8px;">إجمالي العناوين</div>
+                    <div style="font-size: 2rem; font-weight: 700; color: var(--color-primary, #0d9488);">7,128</div>
+                </div>
+                <div style="background: var(--bg-card, #ffffff); border: 1px solid var(--border-color, #e2e8f0); border-radius: var(--radius-lg, 12px); padding: 20px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+                    <div style="font-size: 0.95rem; color: var(--text-secondary, #64748b); margin-bottom: 8px;">إجمالي النسخ</div>
+                    <div style="font-size: 2rem; font-weight: 700; color: var(--color-primary, #0d9488);">13,120</div>
+                </div>
+            </div>
+
+            <div class="table-container" style="max-width: 1000px; margin: 0 auto; overflow-x: auto; background: var(--bg-card, #ffffff); padding: 20px; border-radius: var(--radius-lg, 12px); border: 1px solid var(--border-color, #e2e8f0); box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+                <table id="statsTable" style="width: 100%; border-collapse: collapse; text-align: right; direction: rtl;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid var(--border-color, #e2e8f0); background: var(--bg-secondary, #f8fafc);">
+                            <th style="padding: 12px 16px; text-align: center; width: 60px;">#</th>
+                            <th style="padding: 12px 16px;">التخصص</th>
+                            <th style="padding: 12px 16px; text-align: center;">رقم التصنيف (DDC)</th>
+                            <th style="padding: 12px 16px; text-align: center;">عدد العناوين</th>
+                            <th style="padding: 12px 16px; text-align: center;">عدد النسخ</th>
+                        </tr>
+                    </thead>
+                    <tbody id="statsBody">
+                        <!-- Populated by JS -->
+                    </tbody>
+                    <tfoot>
+                        <tr style="border-top: 2px solid var(--border-color, #e2e8f0); font-weight: 700; background: var(--bg-secondary, #f8fafc);">
+                            <td style="padding: 14px 16px; text-align: center;">-</td>
+                            <td style="padding: 14px 16px;">المجموع الكلي (51 تخصص)</td>
+                            <td style="padding: 14px 16px; text-align: center;">-</td>
+                            <td style="padding: 14px 16px; text-align: center; color: var(--color-primary, #0d9488);">7,128</td>
+                            <td style="padding: 14px 16px; text-align: center; color: var(--color-primary, #0d9488);">13,120</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- Services Section (Bento Grid) -->
+        <section class="section" id="services" aria-labelledby="services-title">
+            <header class="section-header">
+                <span class="section-badge" aria-label="خدمات المكتبة">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><polyline points="10 11 20 11"></polyline><polyline points="10 11 16 5"></polyline><polyline points="10 11 16 17"></polyline></svg>
+                    خدمات المكتبة
+                </span>
+                <h2 id="services-title" class="section-title">خدمات <span>متكاملة</span> للجميع</h2>
+                <p class="section-description">نقدم مجموعة متنوعة من الخدمات الثقافية والمعرفية المصممة لتلبية احتياجات الطلبة، الباحثين، الأطفال، وعشاق المعرفة في آفلو وما حولها.</p>
+            </header>
+
+            <div class="bento-grid" role="list" aria-label="بطاقات الخدمات">
+                <!-- Reading & Research Space -->
+                <article class="bento-card large" role="listitem">
+                    <div class="bento-icon reading" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                    </div>
+                    <div class="bento-content">
+                        <h3 class="bento-title">فضاء المطالعة والبحث الأكاديمي</h3>
+                        <p class="bento-description">قاعات مطالعة هادئة ومجهزة بأحدث التجهيزات لاستقبال الطلبة والباحثين، مع توفير مراجع علمية متخصصة وقواعد بيانات أكاديمية تدعم أعمال البحث والرسائل الجامعية.</p>
+                        <div class="bento-features">
+                            <div class="bento-feature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>قاعات مطالعة فردية وجماعية</div>
+                            <div class="bento-feature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>قواعد بيانات أكاديمية متاحة</div>
+                            <div class="bento-feature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>خدمة الإرشاد الببليوغرافي</div>
+                            <div class="bento-feature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>واي فاي عالي السرعة مجاني</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Smart Digital Catalog -->
+                <article class="bento-card" role="listitem">
+                    <div class="bento-icon digital" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><path d="M8 21h8"></path><path d="M12 17v4"></path></svg>
+                    </div>
+                    <div class="bento-content">
+                        <h3 class="bento-title">الفهرس الرقمي الذكي</h3>
+                        <p class="bento-description">منصة بحث متطورة تتيح تصفية فورية للكتب حسب التخصص، المؤلف، سنة النشر، وحالة التوفر (متاح/معار/محجوز) مع إمكانية حجز النسخ عن بعد.</p>
+                    </div>
+                </article>
+
+                <!-- Children & Creativity Space -->
+                <article class="bento-card" role="listitem">
+                    <div class="bento-icon children" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <div class="bento-content">
+                        <h3 class="bento-title">فضاء الطفل والإبداع</h3>
+                        <p class="bento-description">بيئة محفزة للأطفال والناشئة تضم ركن القراءة المسلية، ورشات الرسم والكتابة الإبداعية، وسينما الأطفال، وبرامج تنشيطية خلال العطل المدرسية.</p>
+                    </div>
+                </article>
+
+                <!-- Cultural Agenda -->
+                <article class="bento-card tall" role="listitem">
+                    <div class="bento-icon events" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    </div>
+                    <div class="bento-content">
+                        <h3 class="bento-title">الأجندة الثقافية والملتقيات</h3>
+                        <p class="bento-description">جدول تفاعلي للأنشطة القادمة: ندوات فكرية، أمسيات شعرية، معارض فنية، ملتقيات جهوية، وورشات تكوينية مفتوحة للعموم مع إمكانية التسجيل الإلكتروني.</p>
+                        <div class="bento-features" style="margin-top: 16px;">
+                            <div class="bento-feature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>ندوات ومحاضرات شهرية</div>
+                            <div class="bento-feature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>أمسيات شعرية وأدبية</div>
+                            <div class="bento-feature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>معارض فنية وتراثية</div>
+                            <div class="bento-feature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>ورشات تكوينية معتمدة</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Additional service cards for grid fill -->
+                <article class="bento-card wide" role="listitem">
+                    <div class="bento-icon reading" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+                    </div>
+                    <div class="bento-content">
+                        <h3 class="bento-title">خدمة الإعارة والاستعارة بين المكتبات</h3>
+                        <p class="bento-description">إمكانية استعارة الكتب لمدة 21 يوماً قابلة للتجديد، مع خدمة الاستعارة بين المكتبات للحصول على عناوين غير متوفرة محلياً بالتنسيق مع شبكة المكتبات العمومية.</p>
+                        <div class="bento-features">
+                            <div class="bento-feature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>إعارة لمدة 21 يوماً قابلة للتجديد</div>
+                            <div class="bento-feature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>استعارة بين المكتبات (PEB)</div>
+                            <div class="bento-feature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>حجز مسبق للكتب المعارة</div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="bento-card" role="listitem">
+                    <div class="bento-icon digital" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                    </div>
+                    <div class="bento-content">
+                        <h3 class="bento-title">الموارد الرقمية وقواعد البيانات</h3>
+                        <p class="bento-description">وصول مجاني لمنصات الكتب الإلكترونية، الدوريات العلمية، الأرشيف الوطني الرقمي، وقواعد البيانات المتخصصة في العلوم الإنسانية والاجتماعية.</p>
+                    </div>
+                </article>
+
+                <article class="bento-card" role="listitem">
+                    <div class="bento-icon children" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <div class="bento-content">
+                        <h3 class="bento-title">دعم ذوي الاحتياجات الخاصة</h3>
+                        <p class="bento-description">تجهيزات مخصصة تشمل كتب برايل، كتب ناطقة، برامج قراءة الشاشة، وممرات ميسرة لضمان حق الجميع في الوصول للمعرفة والثقافة.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Digital Catalog Section - Independent Section -->
+        <section class="section" id="catalog" aria-labelledby="catalog-title">
+            <header class="section-header">
+                <span class="section-badge" aria-label="الفهرس الرقمي">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><path d="M8 21h8"></path><path d="M12 17v4"></path></svg>
+                    الفهرس الرقمي
+                </span>
+                <h2 id="catalog-title" class="section-title">الفهرس <span>الرقمي للكتب</span></h2>
+                <p class="section-description">ابحث واستعرض أكثر من 12,000 عنوان متاح في مكتبتنا. استخدم البحث الفوري والتصفية للوصول للكتاب الذي تحتاجه بسرعة.</p>
+            </header>
+
+            <div class="catalog-section" aria-labelledby="catalog-controls-title">
+                <h3 id="catalog-controls-title" class="catalog-title" style="margin-bottom: 24px;">أدوات البحث والتصفية</h3>
+                <div class="catalog-header">
+                    <div class="catalog-controls">
+                        <div class="search-box" role="search">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                            <input type="search" id="catalogSearch" placeholder="ابحث بالعنوان، المؤلف، رقم التصنيف، أو التخصص..." aria-label="البحث في الفهرس">
+                        </div>
+                        <div class="filter-group" role="group" aria-label="تصفية حسب التصنيف" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
+                            <select id="categorySelect" aria-label="اختر التخصص" style="padding: 10px 16px; border-radius: 8px; border: 1px solid var(--border-color, #cbd5e1); background: var(--bg-card, #ffffff); color: var(--text-primary, #1e293b); font-family: inherit; font-size: 0.95rem; min-width: 240px;">
+                                <option value="all">جميع التخصصات (7,100 كتاب)</option>
+                            </select>
+                            <span id="catalogCount" style="color: var(--text-secondary, #64748b); font-size: 0.9rem;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="books-grid" id="booksGrid" role="list" aria-label="قائمة الكتب">
+                    <!-- Populated by JS -->
+                </div>
+                <div id="catalogPagination" style="display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 32px; flex-wrap: wrap;"></div>
+            </div>
+        </section>
+
+        <!-- Agenda Section -->
+        <section class="section" id="agenda" aria-labelledby="agenda-title">
+            <header class="section-header">
+                <span class="section-badge" aria-label="الأجندة الثقافية">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    الأجندة الثقافية
+                </span>
+                <h2 id="agenda-title" class="section-title">الأجندة <span>الثقافية</span></h2>
+                <p class="section-description">اكتشف الأنشطة والفعاليات القادمة في مكتبتنا. سجل حضورك في الورشات والندوات والمعارض التي تهمك.</p>
+            </header>
+
+            <div class="agenda-grid" id="agendaGrid" role="list" aria-label="قائمة الفعاليات">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- Membership Section -->
+        <section class="section" id="membership" aria-labelledby="membership-title">
+            <div class="membership-section">
+                <div class="membership-container">
+                    <div class="membership-info">
+                        <span class="section-badge" aria-label="خدمة رقمية">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="19" x2="22" y2="19"></path></svg>
+                            خدمة بطاقة القارئ
+                        </span>
+                        <h2 id="membership-title" class="section-title">احصل على <span>بطاقة قارئ رقمية</span></h2>
+                        <p class="section-description">انضم إلى مجتمعنا الثقافي واحصل على بطاقتك الرقمية. تكتمل إجراءات التسجيل والدفع (عبر TPE المتوفر في المكتبة) لإتمام تفعيل البطاقة، مع ضرورة التأكد من صحة المعلومات المسجلة من طرف المكتبي.</p>
+                        <p class="section-description">سجل بياناتك واحصل على بطاقة عضوية افتراضية أنيقة باسمك وفئتك، صالحة للاستخدام فور تفعيلها من طرف إدارة المكتبة.</p>
+
+                        <div class="membership-benefits">
+                            <div class="benefit-item">
+                                <div class="benefit-icon" aria-hidden="true">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"></path><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"></path><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"></path></svg>
+                                </div>
+                                <div class="benefit-text"><strong>التحقق من البيانات</strong> بطاقة رقمية صالحة بعد مراجعة وتأكيد المعلومات من طرف المكتبي</div>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon" aria-hidden="true">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><path d="M8 21h8"></path><path d="M12 17v4"></path></svg>
+                                </div>
+                                <div class="benefit-text"><strong>حجز عن بعد</strong> احجز الكتب واستلمها عند زيارتك</div>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon" aria-hidden="true">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+                                </div>
+                                <div class="benefit-text"><strong>قابلة للطباعة</strong> احفظها كملف PDF أو اطبعها</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="membership-form-card" id="membershipFormCard">
+                        <h3 class="form-title">طلب بطاقة قارئ رقمية</h3>
+                        <p class="form-subtitle">املأ النموذج أدناه للحصول على بطاقتك الرقمية فوراً</p>
+
+                        <form id="membershipForm" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="form-label" for="fullName">الاسم الكامل <span class="required" aria-hidden="true">*</span></label>
+                                    <input type="text" class="form-input" id="fullName" name="fullName" required autocomplete="name" placeholder="مثال: محمد أحمد بن علي">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="nationalId">الرقم الوطني <span class="required" aria-hidden="true">*</span></label>
+                                    <input type="text" class="form-input" id="nationalId" name="nationalId" required autocomplete="off" placeholder="12 رقم" maxlength="12" pattern="\d{12}" title="يجب أن يحتوي على 12 رقم">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="form-label" for="email">البريد الإلكتروني <span class="required" aria-hidden="true">*</span></label>
+                                    <input type="email" class="form-input" id="email" name="email" required autocomplete="email" placeholder="email@example.com">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="phone">رقم الهاتف <span class="required" aria-hidden="true">*</span></label>
+                                    <input type="tel" class="form-input" id="phone" name="phone" required autocomplete="tel" placeholder="05XX XX XX XX" pattern="0[5-7][0-9]{8}" title="رقم جزائري صحيح يبدأ بـ 05، 06، أو 07">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="category">الفئة <span class="required" aria-hidden="true">*</span></label>
+                                <select class="form-select" id="category" name="category" required>
+                                    <option value="">اختر الفئة</option>
+                                    <option value="student">طالب / طالبة جامعية</option>
+                                    <option value="researcher">باحث / أكاديمي</option>
+                                    <option value="employee">موظف</option>
+                                    <option value="retired">متقاعد</option>
+                                    <option value="student_school">تلميذ / تلميذة (ثانوي/ متوسط)</option>
+                                    <option value="child">طفل (أقل من 16 سنة)</option>
+                                    <option value="other">أخرى</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="address">العنوان الكامل</label>
+                                <textarea class="form-input" id="address" name="address" rows="3" placeholder="العنوان بالتفصيل: الحي، الشارع، رقم المبنى، البلدية، الولاية" style="resize: vertical;"></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">
+                                    <input type="checkbox" id="terms" name="terms" required style="width: auto; margin-left: 8px; accent-color: var(--accent-secondary);">
+                                    أوافق على <a href="#terms" style="color: var(--accent-secondary);">شروط الاستخدام</a> و<a href="#privacy" style="color: var(--accent-secondary);">سياسة الخصوصية</a> <span class="required" aria-hidden="true">*</span>
+                                </label>
+                            </div>
+
+                            <button type="submit" class="form-submit" id="submitBtn">
+                                <span class="btn-text">إنشاء بطاقة قارئ رقمية</span>
+                                <span class="btn-loading" style="display: none;">جاري الإنشاء...</span>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Digital Card Preview -->
+                    <div class="digital-card-preview" id="digitalCardPreview" aria-live="polite">
+                        <h3 class="form-title" style="margin-bottom: 24px; color: var(--text-primary);">بطاقتك الرقمية جاهزة</h3>
+                        <div class="digital-card" id="digitalCard">
+                            <div class="digital-card-header">
+                                <div class="digital-card-logo" aria-hidden="true">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                                </div>
+                                <span class="digital-card-type" id="cardType">قارئ مميز</span>
+                            </div>
+                            <div class="digital-card-body">
+                                <div class="digital-card-name" id="cardName">محمد أحمد بن علي</div>
+                                <div class="digital-card-category" id="cardCategory">طالب جامعي</div>
+                                <div class="digital-card-details">
+                                    <div class="detail-item">
+                                        <span class="detail-label">الرقم الوطني</span>
+                                        <span class="detail-value" id="cardNationalId">123456789012</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="detail-label">تاريخ الإصدار</span>
+                                        <span class="detail-value" id="cardIssueDate">2025-01-15</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="detail-label">صلاحية حتى</span>
+                                        <span class="detail-value" id="cardExpiryDate">2026-01-15</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span class="detail-label">رقم البطاقة</span>
+                                        <span class="detail-value" id="cardNumber">BPL-AFL-2025-001234</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="digital-card-footer">
+                                <div class="digital-card-id">مكتبة المطالعة العمومية – ملحقة الشهيد شريط محمد – آفلو</div>
+                                <div class="digital-card-actions">
+                                    <button class="digital-card-btn secondary" onclick="downloadCardAsImage()" id="downloadCardBtn">حفظ كصورة</button>
+                                    <button class="digital-card-btn primary" onclick="printCard()">طباعة البطاقة</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                </div>
+                <div>
+                    <div class="footer-title">مكتبة المطالعة العمومية</div>
+                    <div class="footer-subtitle">ملحقة الشهيد شريط محمد – آفلو<br>التابعة لوزارة الثقافة والفنون</div>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>روابط سريعة</h4>
+                <nav class="footer-links" aria-label="روابط سريعة">
+                    <a href="#hero" class="footer-link">الرئيسية</a>
+                    <a href="#services" class="footer-link">خدماتنا</a>
+                    <a href="#catalog" class="footer-link">الفهرس الرقمي</a>
+                    <a href="#membership" class="footer-link">بطاقة القارئ</a>
+                    <a href="#agenda" class="footer-link">الأجندة الثقافية</a>
+                </nav>
+            </div>
+
+            <div class="footer-column">
+                <h4>ساعات العمل</h4>
+                <div class="footer-contact" style="gap: 8px;">
+                    <div class="contact-item" style="justify-content: flex-start;">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                        <span>الأحد - الخميس: 08:00 - 18:00</span>
+                    </div>
+                    <div class="contact-item" style="justify-content: flex-start;">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                        <span>السبت: 09:00 - 14:00</span>
+                    </div>
+                    <div class="contact-item" style="justify-content: flex-start;">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                        <span>الجمعة: 08:00 - 18:00</span>
+                    </div>
+                    <div class="contact-item" style="justify-content: flex-start;">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                        <span>العطل الرسمية: مغلق</span>
+                    </div>
+                    <div class="contact-item" style="justify-content: flex-start;">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                        <span>فترة الامتحانات: 08:00 - 20:00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>تواصل معنا</h4>
+                <div class="footer-contact">
+                    <address class="contact-item" aria-label="العنوان">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <span>آفلو، ولاية الأغواط، الجزائر</span>
+                    </address>
+                    <a href="tel:+21329176572" class="contact-item" aria-label="الهاتف">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <span>029 17 65 72</span>
+                    </a>
+                    <a href="mailto:mouarnoughi@gmail.com" class="contact-item" aria-label="البريد الإلكتروني">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        <span>mouarnoughi@gmail.com</span>
+                    </a>
+                    <a href="https://www.m-culture.gov.dz/index.php/ar/" target="_blank" rel="noopener" class="contact-item" aria-label="موقع وزارة الثقافة">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        <span>وزارة الثقافة والفنون</span>
+                    </a>
+                    <a href="https://maps.app.goo.gl/gtQ47CcY7J6BcvmaA" target="_blank" rel="noopener" class="contact-item" aria-label="الموقع على الخريطة">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <span>موقع المكتبة على الخريطة</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright" id="copyrightYear">&copy; 2025 مكتبة المطالعة العمومية – ملحقة الشهيد شريط محمد – آفلو. جميع الحقوق محفوظة لوزارة الثقافة والفنون.</p>
+            <div class="footer-social">
+                <a href="https://www.facebook.com/profile.php?id=100083372169394" target="_blank" rel="noopener" class="social-link" aria-label="فيسبوك"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                <a href="https://twitter.com/culture_dz" target="_blank" rel="noopener" class="social-link" aria-label="تويتر"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+                <a href="https://youtube.com/@culturealgerie" target="_blank" rel="noopener" class="social-link" aria-label="يوتيوب"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+                <a href="https://instagram.com/culture.dz" target="_blank" rel="noopener" class="social-link" aria-label="انستغرام"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Terms & Privacy Modals (placeholder) -->
+    <div class="modal-overlay" id="termsModal" role="dialog" aria-modal="true" aria-labelledby="termsTitle" hidden>
+        <div class="modal" style="max-width: 700px;">
+            <header class="modal-header">
+                <h2 class="modal-title" id="termsTitle">شروط الاستخدام</h2>
+                <button class="modal-close" onclick="closeModal('termsModal')" aria-label="إغلاق"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+            </header>
+            <div class="modal-body" style="max-height: 60vh; overflow-y: auto;">
+                <p class="modal-book-description">هذه صفحة تجريبية لشروط الاستخدام. في الإصدار النهائي، ستحتوي على الشروط القانونية الكاملة لمكتبة المطالعة العمومية – ملحقة الشهيد شريط محمد – آفلو، التابعة لوزارة الثقافة والفنون.</p>
+                <p class="modal-book-description" style="margin-top: 16px;"><strong>ملاحظة:</strong> هذا المحتوى تجريبي ويحتاج إلى مراجعة قانونية قبل النشر.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle" hidden>
+        <div class="modal" style="max-width: 700px;">
+            <header class="modal-header">
+                <h2 class="modal-title" id="privacyTitle">سياسة الخصوصية</h2>
+                <button class="modal-close" onclick="closeModal('privacyModal')" aria-label="إغلاق"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+            </header>
+            <div class="modal-body" style="max-height: 60vh; overflow-y: auto;">
+                <p class="modal-book-description">هذه صفحة تجريبية لسياسة الخصوصية. في الإصدار النهائي، ستحتوي على سياسة حماية البيانات الشخصية متوافقة مع القانون الجزائري 18-07 المتعلق بحماية المعطيات ذات الطابع الشخصي.</p>
+                <p class="modal-book-description" style="margin-top: 16px;"><strong>ملاحظة:</strong> هذا المحتوى تجريبي ويحتاج إلى مراجعة قانونية قبل النشر.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Book Detail Modal -->
+    <div class="modal-overlay" id="bookModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="modal">
+            <header class="modal-header">
+                <h2 class="modal-title" id="modalTitle">تفاصيل الكتاب</h2>
+                <button class="modal-close" id="modalClose" aria-label="إغلاق النافذة">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </header>
+            <div class="modal-body" id="modalBody">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Main App Script -->
+    <script src="js/stats-data.js"></script>
+    <script src="js/books-data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

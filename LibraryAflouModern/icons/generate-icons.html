@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>توليد أيقونات PWA - مكتبة آفلو</title>
+    <style>
+        body { font-family: 'IBM Plex Sans Arabic', sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; background: #F8FAFC; }
+        .container { background: white; padding: 30px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+        h1 { color: #1E293B; margin-bottom: 20px; }
+        .icon-preview { text-align: center; margin: 20px 0; }
+        .icon-preview img { max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .sizes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; margin: 20px 0; }
+        .size-card { background: #F1F5F9; padding: 16px; border-radius: 12px; text-align: center; }
+        .size-card canvas { max-width: 100%; border-radius: 8px; background: white; }
+        .btn { background: #0D9488; color: white; border: none; padding: 12px 24px; border-radius: 8px; font-size: 1rem; cursor: pointer; font-family: inherit; margin: 8px; }
+        .btn:hover { background: #0F766E; }
+        .btn:disabled { background: #94A3B8; cursor: not-allowed; }
+        .status { padding: 12px; border-radius: 8px; margin: 16px 0; display: none; }
+        .status.success { background: #D1FAE5; color: #065F46; display: block; }
+        .status.error { background: #FEE2E2; color: #991B1B; display: block; }
+        .note { font-size: 0.9rem; color: #64748B; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 توليد أيقونات PWA لمكتبة آفلو</h1>
+        <p>هذه الصفحة تحول أيقونة SVG الأساسية إلى أحجام PNG المطلوبة لـ PWA.</p>
+        
+        <div class="icon-preview">
+            <h3>الأيقونة الأساسية (SVG)</h3>
+            <img id="svgPreview" src="icon.svg" alt="أيقونة المكتبة" width="192" height="192">
+        </div>
+        
+        <div>
+            <button class="btn" id="generateBtn" onclick="generateIcons()">🔄 توليد جميع الأحجام</button>
+            <button class="btn" id="downloadAllBtn" onclick="downloadAll()" disabled>📥 تحميل الكل (ZIP)</button>
+        </div>
+        
+        <div id="status" class="status"></div>
+        
+        <h3>الأحجام المولدة:</h3>
+        <div class="sizes-grid" id="sizesGrid"></div>
+        
+        <p class="note">
+            <strong>ملاحظة:</strong> في بيئة الإنتاج، يُفضل استخدام أدوات مثل <code>sharp</code> (Node.js) أو <code>ImageMagick</code> لتوليد الأيقونات بدقة عالية. 
+            هذه الصفحة تستخدم Canvas API في المتصفح كحل بديل سريع.
+        </p>
+    </div>
+
+    <script>
+        const ICON_SIZES = [72, 96, 128, 144, 152, 192, 384, 512];
+        const generatedCanvases = new Map();
+        
+        async function generateIcons() {
+            const status = document.getElementById('status');
+            const grid = document.getElementById('sizesGrid');
+            const btn = document.getElementById('generateBtn');
+            const downloadBtn = document.getElementById('downloadAllBtn');
+            
+            btn.disabled = true;
+            btn.textContent = '⏳ جاري التوليد...';
+            status.className = 'status';
+            status.textContent = '';
+            grid.innerHTML = '';
+            generatedCanvases.clear();
+            
+            try {
+                // Load SVG
+                const svgResponse = await fetch('icon.svg');
+                const svgText = await svgResponse.text();
+                
+                // Create image from SVG
+                const img = new Image();
+                const svgBlob = new Blob([svgText], { type: 'image/svg+xml' });
+                const svgUrl = URL.createObjectURL(svgBlob);
+                
+                await new Promise((resolve, reject) => {
+                    img.onload = resolve;
+                    img.onerror = reject;
+                    img.src = svgUrl;
+                });
+                
+                // Generate each size
+                for (const size of ICON_SIZES) {
+                    const canvas = document.createElement('canvas');
+                    canvas.width = size;
+                    canvas.height = size;
+                    const ctx = canvas.getContext('2d');
+                    
+                    // Enable high quality scaling
+                    ctx.imageSmoothingEnabled = true;
+                    ctx.imageSmoothingQuality = 'high';
+                    
+                    // Draw SVG scaled to canvas
+                    ctx.drawImage(img, 0, 0, size, size);
+                    
+                    generatedCanvases.set(size, canvas);
+                    
+                    // Add to grid
+                    const card = document.createElement('div');
+                    card.className = 'size-card';
+                    card.innerHTML = `
+                        <strong>${size}×${size}</strong>
+                        <br>
+                        <canvas width="${size}" height="${size}" style="max-width: 100%;"></canvas>
+                        <br>
+                        <button class="btn" style="padding: 6px 12px; font-size: 0.8rem; margin-top: 8px;" 
+                                onclick="downloadSingle(${size})">تحميل</button>
+                    `;
+                    const cardCanvas = card.querySelector('canvas');
+                    cardCanvas.width = size;
+                    cardCanvas.height = size;
+                    cardCanvas.getContext('2d').drawImage(img, 0, 0, size, size);
+                    grid.appendChild(card);
+                }
+                
+                URL.revokeObjectURL(svgUrl);
+                
+                status.className = 'status success';
+                status.textContent = `✅ تم توليد ${ICON_SIZES.length} أيقونة بنجاح!`;
+                downloadBtn.disabled = false;
+                btn.textContent = '🔄 إعادة التوليد';
+                btn.disabled = false;
+                
+            } catch (error) {
+                console.error(error);
+                status.className = 'status error';
+                status.textContent = `❌ خطأ: ${error.message}`;
+                btn.disabled = false;
+                btn.textContent = '🔄 محاولة مرة أخرى';
+            }
+        }
+        
+        function downloadSingle(size) {
+            const canvas = generatedCanvases.get(size);
+            if (!canvas) return;
+            
+            const link = document.createElement('a');
+            link.download = `icon-${size}.png`;
+            link.href = canvas.toDataURL('image/png');
+            link.click();
+        }
+        
+        function downloadAll() {
+            // Create individual downloads with small delay
+            ICON_SIZES.forEach((size, i) => {
+                setTimeout(() => downloadSingle(size), i * 100);
+            });
+            
+            const status = document.getElementById('status');
+            status.className = 'status success';
+            status.textContent = '✅ بدأ تحميل جميع الملفات...';
+        }
+    </script>
+</body>
+</html>
